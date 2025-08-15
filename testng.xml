@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Ninja project App suite">
+	<listeners>
+    <listener class-name="com.ninja.qa.ilestener.Mylisteneres"/>
+  </listeners>
+  <test  name="Ninja Test">
+    <classes>
+    <class name="com.ninja.qa.tests.RegisterPageTest"/>
+      <class name="com.ninja.qa.tests.LoginPageTest"/>
+      <class name="com.ninja.qa.tests.SearchPageTest"/>
+       
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
